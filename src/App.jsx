@@ -21,7 +21,7 @@ import {
 
 /* Backend + deployment config. Nothing below is sample data. */
 const API = 'https://altare-wake.ejramwayne.workers.dev'
-const ADDRESS = 'sg-sgp07.altare.global:25463'
+const ADDRESS = 'sg-sgp02.altare.global:25496'
 const REGION = 'Singapore'
 const WORLD = 'world'
 
